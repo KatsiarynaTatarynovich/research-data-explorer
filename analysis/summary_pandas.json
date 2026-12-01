@@ -1,0 +1,29 @@
+[
+  {
+    "measurement_type": "protein_concentration",
+    "unit": "g/L",
+    "count": 1,
+    "mean": 2.6,
+    "median": 2.6,
+    "min": 2.6,
+    "max": 2.6
+  },
+  {
+    "measurement_type": "protein_concentration",
+    "unit": "mg/mL",
+    "count": 3,
+    "mean": 2.5,
+    "median": 2.6,
+    "min": 1.8,
+    "max": 3.1
+  },
+  {
+    "measurement_type": "temperature",
+    "unit": "C",
+    "count": 1,
+    "mean": 22.5,
+    "median": 22.5,
+    "min": 22.5,
+    "max": 22.5
+  }
+]
